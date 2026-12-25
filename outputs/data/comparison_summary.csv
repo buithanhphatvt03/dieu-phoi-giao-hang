@@ -1,0 +1,13 @@
+﻿Metric,Baseline_FIFO,GA_2opt,Delta,Delta_%
+Orders_Served,237.0,300.0,63.0,26.58
+Orders_Dropped,63.0,0.0,-63.0,-100.0
+Open_Vehicles,26.0,23.0,-3.0,-11.54
+Total_Trips,57.0,55.0,-2.0,-3.51
+Total_Distance_km,4111.93,2578.99,-1532.94,-37.28
+Fixed_Cost_VND,21900000.0,18550000.0,-3350000.0,-15.3
+Var_Cost_VND,30438245.0,18317397.0,-12120848.0,-39.82
+Total_Cost_VND,52338245.0,36867397.0,-15470848.0,-29.56
+Avg_Fill_Weight_%,74.53,87.67,13.14,17.63
+Avg_Fill_Volume_%,42.65,48.48,5.83,13.67
+Avg_Duration_min,186.14,169.95,-16.19,-8.7
+GA_Gen0_Cost_VND,,43036942.0,-6169545.0,-14.34
